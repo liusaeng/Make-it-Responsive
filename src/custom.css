@@ -1,0 +1,96 @@
+/* Styles that Tailwind cannot express — imported into the Tailwind build */
+
+.job-highlight {
+  position: relative;
+  display: inline-block;
+  z-index: 0;
+}
+
+.job-highlight::before {
+  content: "";
+  position: absolute;
+  left: -2px;
+  right: -2px;
+  bottom: 0.08em;
+  height: 0.42em;
+  background-color: #ff6551;
+  z-index: -1;
+  border-radius: 1px;
+}
+
+.category-icon-wrap {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: rgba(255, 101, 81, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.category-icon-wrap i {
+  font-size: 28px;
+  color: #ff6551;
+}
+
+@media (min-width: 768px) {
+  .category-card:hover {
+    background-color: #edf2f7;
+    border-color: #edf2f7;
+  }
+
+  .category-card:hover .category-icon-wrap {
+    background-color: #ff6551;
+  }
+
+  .category-card:hover .category-icon-wrap i {
+    color: #ffffff;
+  }
+}
+
+@media (max-width: 767px) {
+  .category-card.is-active {
+    background-color: #edf2f7;
+    border-color: #edf2f7;
+  }
+
+  .category-card.is-active .category-icon-wrap {
+    background-color: #ff6551;
+  }
+
+  .category-card.is-active .category-icon-wrap i {
+    color: #ffffff;
+  }
+}
+
+.explore-card {
+  background-color: #ff6551;
+  border-color: #ff6551;
+  background-image: url("data:image/svg+xml,%3Csvg width='333' height='268' viewBox='0 0 333 268' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M-20 180C40 140 80 220 140 180C200 140 260 200 320 160' stroke='rgba(255,255,255,0.15)' stroke-width='2'/%3E%3Cpath d='M-20 210C50 170 90 240 150 200C210 160 270 230 350 190' stroke='rgba(255,255,255,0.12)' stroke-width='2'/%3E%3Cpath d='M-20 140C30 100 100 160 160 120C220 80 280 150 340 110' stroke='rgba(255,255,255,0.1)' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.explore-card:hover {
+  background-color: #f55a46;
+  border-color: #f55a46;
+}
+
+.card-arrow {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 100%;
+  color: #183b56;
+  width: 8px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.explore-card .card-arrow {
+  color: #ffffff;
+}

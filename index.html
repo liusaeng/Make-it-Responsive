@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browse by Job Categories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSr6JuiDvyFhVEV2mTk6E345J34E+T1frnhnvNzbPMAwDr1aQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              navy: "#183B56",
+              slate: "#5A7184",
+              accent: "#FF6551",
+            },
+            fontFamily: {
+              poppins: ["Poppins", "sans-serif"],
+              "dm-sans": ["DM Sans", "sans-serif"],
+            },
+            width: { card: "333px" },
+            height: { card: "268px" },
+            maxWidth: { section: "1420px" },
+            lineHeight: {
+              "title-desktop": "50px",
+              "title-mobile": "40px",
+              "card-title": "32px",
+              "card-sub": "28px",
+            },
+            letterSpacing: { "card-title": "0.2px" },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="bg-white font-poppins text-navy antialiased">
+  <main
+    class="mx-auto w-full max-w-card px-[21px] pt-[31.2px] md:max-w-section md:px-6 md:pt-[65.95px] lg:px-8"
+  >
+    <!-- Section: 333×2422 mobile / ~1420×736 desktop -->
+    <section
+      class="flex w-full flex-col items-center md:min-h-[736px]"
+      aria-labelledby="categories-heading"
+    >
+      <!-- Heading: 327×80 mobile / 312×100 desktop -->
+      <h1
+        id="categories-heading"
+        class="mx-auto mb-[40px] w-[327px] text-center font-poppins text-[30px] font-bold leading-title-mobile text-navy md:mb-[70px] md:w-[312px] md:text-[40px] md:leading-title-desktop"
+      >
+        Browse by<br />
+        <span class="job-highlight">Job</span> Categories
+      </h1>
+
+      <!-- Cards grid -->
+      <div
+        class="grid w-full grid-cols-1 justify-items-center gap-[30px] md:grid-cols-4 md:justify-items-stretch md:gap-x-[29.33px] md:gap-y-[30px]"
+      >
+        <!-- Digital Marketing -->
+        <article class="category-card group relative flex h-card w-card flex-col rounded-lg border border-[#E5EAF2] bg-white p-[30px] transition-colors">
+          <div class="category-icon-wrap">
+            <i class="fas fa-bullhorn" aria-hidden="true"></i>
+          </div>
+          <h2 class="mt-[60px] font-poppins text-[20px] font-semibold leading-card-title tracking-card-title text-navy">
+            Digital Marketing
+          </h2>
+          <p class="mt-2 font-dm-sans text-base font-normal leading-card-sub text-slate">
+            143 Jobs Opened
+          </p>
+          <span class="card-arrow absolute bottom-[30px] right-[30px]" aria-hidden="true">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+        </article>
+
+        <!-- Art & Design -->
+        <article class="category-card group relative flex h-card w-card flex-col rounded-lg border border-[#E5EAF2] bg-white p-[30px] transition-colors">
+          <div class="category-icon-wrap">
+            <i class="fas fa-pen-nib" aria-hidden="true"></i>
+          </div>
+          <h2 class="mt-[60px] font-poppins text-[20px] font-semibold leading-card-title tracking-card-title text-navy">
+            Art &amp; Design
+          </h2>
+          <p class="mt-2 font-dm-sans text-base font-normal leading-card-sub text-slate">
+            110 Jobs Opened
+          </p>
+          <span class="card-arrow absolute bottom-[30px] right-[30px]" aria-hidden="true">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+        </article>
+
+        <!-- Accounting (highlighted on mobile per design) -->
+        <article
+          class="category-card is-active group relative flex h-card w-card flex-col rounded-lg border border-[#E5EAF2] bg-white p-[30px] transition-colors"
+        >
+          <div class="category-icon-wrap">
+            <i class="fas fa-dollar-sign" aria-hidden="true"></i>
+          </div>
+          <h2 class="mt-[60px] font-poppins text-[20px] font-semibold leading-card-title tracking-card-title text-navy">
+            Accounting
+          </h2>
+          <p class="mt-2 font-dm-sans text-base font-normal leading-card-sub text-slate">
+            158 Jobs Opened
+          </p>
+          <span class="card-arrow absolute bottom-[30px] right-[30px]" aria-hidden="true">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+        </article>
+
+        <!-- Photography -->
+        <article class="category-card group relative flex h-card w-card flex-col rounded-lg border border-[#E5EAF2] bg-white p-[30px] transition-colors">
+          <div class="category-icon-wrap">
+            <i class="fas fa-camera" aria-hidden="true"></i>
+          </div>
+          <h2 class="mt-[60px] font-poppins text-[20px] font-semibold leading-card-title tracking-card-title text-navy">
+            Photography
+          </h2>
+          <p class="mt-2 font-dm-sans text-base font-normal leading-card-sub text-slate">
+            95 Jobs Opened
+          </p>
+          <span class="card-arrow absolute bottom-[30px] right-[30px]" aria-hidden="true">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+        </article>
+
+        <!-- Copy Writing -->
+        <article class="category-card group relative flex h-card w-card flex-col rounded-lg border border-[#E5EAF2] bg-white p-[30px] transition-colors">
+          <div class="category-icon-wrap">
+            <i class="fas fa-edit" aria-hidden="true"></i>
+          </div>
+          <h2 class="mt-[60px] font-poppins text-[20px] font-semibold leading-card-title tracking-card-title text-navy">
+            Copy Writing
+          </h2>
+          <p class="mt-2 font-dm-sans text-base font-normal leading-card-sub text-slate">
+            87 Jobs Opened
+          </p>
+          <span class="card-arrow absolute bottom-[30px] right-[30px]" aria-hidden="true">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+        </article>
+
+        <!-- Music -->
+        <article class="category-card group relative flex h-card w-card flex-col rounded-lg border border-[#E5EAF2] bg-white p-[30px] transition-colors">
+          <div class="category-icon-wrap">
+            <i class="fas fa-headphones" aria-hidden="true"></i>
+          </div>
+          <h2 class="mt-[60px] font-poppins text-[20px] font-semibold leading-card-title tracking-card-title text-navy">
+            Music
+          </h2>
+          <p class="mt-2 font-dm-sans text-base font-normal leading-card-sub text-slate">
+            62 Jobs Opened
+          </p>
+          <span class="card-arrow absolute bottom-[30px] right-[30px]" aria-hidden="true">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+        </article>
+
+        <!-- Human Resources -->
+        <article class="category-card group relative flex h-card w-card flex-col rounded-lg border border-[#E5EAF2] bg-white p-[30px] transition-colors">
+          <div class="category-icon-wrap">
+            <i class="fas fa-users" aria-hidden="true"></i>
+          </div>
+          <h2 class="mt-[60px] font-poppins text-[20px] font-semibold leading-card-title tracking-card-title text-navy">
+            Human Resources
+          </h2>
+          <p class="mt-2 font-dm-sans text-base font-normal leading-card-sub text-slate">
+            124 Jobs Opened
+          </p>
+          <span class="card-arrow absolute bottom-[30px] right-[30px]" aria-hidden="true">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+        </article>
+
+        <!-- Explore more -->
+        <a
+          href="#"
+          class="explore-card group relative flex h-card w-card flex-col justify-center rounded-lg border p-[30px] transition-colors"
+        >
+          <p class="max-w-[200px] font-poppins text-[20px] font-semibold leading-card-title text-white">
+            Explore 30 More Categories
+          </p>
+          <span class="card-arrow absolute bottom-[30px] right-[30px]" aria-hidden="true">
+            <i class="fas fa-arrow-right"></i>
+          </span>
+        </a>
+      </div>
+    </section>
+  </main>
+  </body>
+</html>
